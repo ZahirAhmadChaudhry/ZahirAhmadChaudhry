@@ -1,6 +1,6 @@
 # Zahir Ahmad
 
-**AI/ML Engineer** · Lahore, Pakistan · Open to relocation
+**AI/ML Engineer**
 
 I build speech and language applications in Python. My latest work includes **LectureLens**, a tool that answers students' questions during a lecture using the live transcript. With Whisper and FastAPI, it processes 30 seconds of audio in under five seconds.
 

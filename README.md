@@ -1,63 +1,39 @@
-[![MasterHead](https://miro.medium.com/v2/resize:fit:1400/1*BIpRgx5FsEMhr1k2EqBKFg.gif)]
+# Zahir Ahmad
 
-<h1 align="center">Zahir Ahmad</h1>
-<h3 align="center">Machine Learning Research Engineer | MSc ML & Data Mining | Applying AI in Healthcare & Sustainability</h3>
+**AI/ML Engineer** · Lahore, Pakistan · Open to relocation
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zahirahmadchaudhry&label=Profile%20views&color=0e75b6&style=flat" alt="zahirahmadchaudhry" /> </p>
+I build speech and language applications in Python. My latest work includes **LectureLens**, a tool that answers students' questions during a lecture using the live transcript. With Whisper and FastAPI, it processes 30 seconds of audio in under five seconds.
 
----
+I'm looking for a **junior or associate AI/ML engineering role in Pakistan**. I'm also open to paid internships that can lead to full-time work.
 
-### 👨‍💻 About Me
+[LinkedIn](https://www.linkedin.com/in/zahirahmadchaudhry/) · [Kaggle](https://www.kaggle.com/zahirahmadch) · zahirahmadchaudhry [at] gmail [dot] com
 
-- 🎓 MSc in Machine Learning & Data Mining at Université Jean Monnet, France
-- 🔬 Research Engineer at Laboratoire Coactis - working on NLP for sustainability discourse and Healthcare AI
-- 📊 Built explainable ML systems for ICU infection risk prediction (AUC-ROC > 0.98)
-- 🤖 Specialized in NLP, LLMs, Multi-Agent Systems, and Explainable AI
-- 📄 Paper under review: *Explainable ICU Infection Risk Prediction* (Int. J. Medical Informatics)
+## Public projects
 
----
+### [Electricity forecasting and anomaly detection](https://github.com/ZahirAhmadChaudhry/Energy_Consumption_Anomaly_Detection)
 
-### 🔭 Current Focus
+I trained LightGBM to forecast hourly electricity use and flagged unusual gaps between predictions and actual readings. The repository includes a FastAPI service, API tests and a Docker setup.
 
-- Multi-agent LLM systems with LangGraph
-- Physics-informed machine learning
-- Explainable AI for high-stakes domains
-- Graph Neural Networks for recommendations
+### [Multilingual question answering](https://github.com/ZahirAhmadChaudhry/xquade_implicit_biase)
 
----
+I tested whether language tags or example answers helped a model answer questions on XQuAD. In the [four-language comparison](https://github.com/ZahirAhmadChaudhry/xquade_implicit_biase/blob/main/RESULTS_ANALYSIS.md), adding examples raised the Thai BERTScore F1 from **0.884 to 0.969**.
 
-### 🛠️ Tech Stack
+### [Product recommendations for the Carrefour challenge](https://github.com/ZahirAhmadChaudhry/Recommendation_Systems_Kaggle)
 
-**Languages:** Python, C++, SQL, R
+I led a team of three predicting repeat purchases for over 100,000 customers. Grouping shoppers by purchase frequency helped us improve Hit Rate@10 from **0.33 to 0.36**.
 
-**ML/DL:** PyTorch, TensorFlow, Scikit-learn, HuggingFace, LangChain, LangGraph
+### [3D object detection in microscopy images](https://github.com/ZahirAhmadChaudhry/Cryo-ET-Object-Detection-and-Segmentation-Kaggle)
 
-**Specializations:** NLP/LLMs (BERT, GPT, RAG, LoRA), Computer Vision, GNNs, Transfer Learning, Multi-Agent Systems
+My team combined YOLO and a 3D U-Net to locate protein complexes in microscopy images. Post-processing raised our F4 score from **0.745 to 0.810**.
 
-**MLOps:** Docker, Kubernetes, SLURM, MLflow, Optuna, W&B, DVC, Git
+## Applied research
 
-**Data:** Pandas, NumPy, SHAP, LIME, PostgreSQL, MongoDB, Vector DBs (Pinecone, Chroma)
+**Transcript review** · At Coactis, I built a LangGraph tool to flag conflicting sustainability goals in transcripts from 1,074 French videos. It cut the time researchers spent labelling passages by **89%** compared with manual review.
 
-**Cloud/Viz:** Azure, CUDA, Streamlit, Plotly, Matplotlib
+**Disagreement detection** · In a collaboration between Université Jean Monnet and the University of Glasgow, I developed a PyTorch model that tracks how two speakers respond to each other. I evaluated it on 680 conversation clips.
 
----
+**ICU infection risk** · I worked with clinicians to predict infection risk and built a Streamlit prototype that used SHAP to explain individual predictions. Our best model achieved a **ROC AUC of 0.98** in the study.
 
-### 🏆 Recent Projects
+## Background
 
-- **French Sustainability Paradox Detection**: Built first large-scale corpus (1,074 videos) with 97% accuracy using NLP + LLMs
-- **ICU Infection Risk Prediction**: Explainable ML pipeline integrating clinical and organizational data
-- **Graph Neural Networks for E-Commerce**: Kaggle competition - benchmarked NGCF, LightGCN (Hitrate@10: 0.36)
-- **Multilingual LLM Bias Evaluation**: Quantified translation bias across 11 languages using XQuAD
-- **CryoET 3D Object Detection**: Protein complex detection in cryo-electron tomograms
-
----
-
-### 📫 Connect
-
-- LinkedIn: [zahirahmadchaudhry](https://www.linkedin.com/in/zahirahmadchaudhry/)
-- Email: zahirahmadchaudhry[at]gmail[dot]com
-- Kaggle: [zahirahmadch](https://www.kaggle.com/zahirahmadch)
-
----
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=zahirahmadchaudhry&show_icons=true&locale=en&layout=compact" alt="zahirahmadchaudhry" /></p>
+I earned an MSc in Machine Learning and Data Mining at Université Jean Monnet in France, ranking third in a class of 23. I also studied entrepreneurship and leadership at IAE Saint-Étienne.

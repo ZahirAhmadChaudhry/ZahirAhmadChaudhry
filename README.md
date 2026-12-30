@@ -3,9 +3,6 @@
 **AI/ML Engineer**
 
 I build speech and language applications in Python. My latest work includes **LectureLens**, a tool that answers students' questions during a lecture using the live transcript. With Whisper and FastAPI, it processes 30 seconds of audio in under five seconds.
-
-I'm looking for a **junior or associate AI/ML engineering role in Pakistan**. I'm also open to paid internships that can lead to full-time work.
-
 [LinkedIn](https://www.linkedin.com/in/zahirahmadchaudhry/) · [Kaggle](https://www.kaggle.com/zahirahmadch) · zahirahmadchaudhry [at] gmail [dot] com
 
 ## Public projects
